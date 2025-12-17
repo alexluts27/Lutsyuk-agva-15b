@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>My Business - Home</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: grey;
+    }
+
+    
+    nav {
+      display: flex;
+      justify-content: center;
+      background-color: purple;
+      padding: 15px 0;
+    }
+
+    nav a {
+      color: black;
+      margin: 0 20px;
+      text-decoration: none;
+      font-size: 18px;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: grey;
+      transform: scale(1.1);
+    }
+
+    .container {
+      display: flex;
+      padding: 20px;
+    }
+
+    .sidebar {
+      width: 25%;
+      padding: 20px;
+    }
+
+    .main {
+      width: 75%;
+      padding: 20px;
+    }
+
+    .features {
+      display: flex;
+      justify-content: space-between;
+      margin: 20px;
+    }
+
+    .box {
+      width: 48%;
+      padding: 20px;
+      border-radius: 10px;
+      color: black;
+    }
+
+    .box button {
+      margin-top: 10px;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 8px;
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <a href="home.html">Home</a>
+    <a href="contact.html">Contact Us</a>
+    <a href="#">Apparel</a>
+  </nav>
+
+  <div  class="container">
+
+    <div class="sidebar">
+      <img src="https://via.placeholder.com/150" alt="Logo" style="width:100%; border-radius:10px;">
+
+      <h3>Guaranteed</h3>
+      <ul>
+        <li>quality parts</li>
+        <li>quality clothes</li>
+        <li>fast shipping</li>
+      </ul>
+    </div>
+
+    <div class="main">
+      <h1>Lawless Designs</h1>
+      <p>
+        Lawless Designs is a bold, performance-driven brand built 
+            for riders who live life on the edge. Specializing in custom
+            e-moto parts and rider-inspired merch, Lawless Designs blends
+            rugged craftsmanship with street-ready style. Every product 
+            is made for those who crave freedom, speed, and individuality—on 
+            and off the bike. From precision-engineered components to apparel 
+            that carries attitude, Lawless Designs stands for quality, 
+            and the untamed spirit of the open road.
+      </p>
+    </div>
+
+  </div>
+
+  <div id="specialoffers" class="features">
+    <div class="box" style="background-color:purple;">
+      <h2>New Customer?</h2>
+      <p>Get 20% off your first order!</p>
+      <button>Learn More</button>
+    </div>
+
+    <div class="box" style="background-color:purple;">
+      <h2>Need Parts? </h2>
+      <p>Check out our latest products.</p>
+      <button>Learn More</button>
+    </div>
+  </div>
+<div style="text-align:center;"><button id="hidebutton" 
+onclick-"hideAds ()"> Hide Offers</button></div>
+
+<script>
+function hideAds () { 
+var x = document.getElementById("specialoffers");
+var y = document.getElementById("hidebutton");
+x.style.display ="none";
+y.style.display ="none";
+}
+</script>
